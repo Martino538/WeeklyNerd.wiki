@@ -1,1 +1,1 @@
-Welcome to the WeeklyNerd wiki!
+Welkom op mijn Blog van de wekelijkse Weekly Nerds
