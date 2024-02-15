@@ -2,4 +2,5 @@
 
 ## Weekly Nerds
 
-* Kilian Valkhof
+* [Kilian Valkhof](#)
+* [Fenne de Wilde](#)
